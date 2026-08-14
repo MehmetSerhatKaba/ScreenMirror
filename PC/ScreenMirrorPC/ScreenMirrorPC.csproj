@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Platforms>x64</Platforms>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <AssemblyName>ScreenMirrorPC</AssemblyName>
+    <RootNamespace>ScreenMirrorPC</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Ekran görüntüsünü DirectX texture olarak yakalayıp CPU'ya kopyalamak için -->
+    <PackageReference Include="Vortice.Direct3D11" Version="3.8.3" />
+    <PackageReference Include="Vortice.DXGI" Version="3.8.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- FFmpeg binary'sini çıktı klasörüne kopyala (varsa) -->
+    <None Include="tools\ffmpeg\**" CopyToOutputDirectory="PreserveNewest" Condition="Exists('tools\ffmpeg')" />
+  </ItemGroup>
+
+</Project>

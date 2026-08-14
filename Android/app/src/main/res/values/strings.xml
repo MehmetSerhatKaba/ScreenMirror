@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ekran Yansıtma</string>
+    <string name="searching_for_pc">PC aranıyor…</string>
+    <string name="no_pc_found">Ağda PC bulunamadı. PC\'de uygulamanın açık olduğundan emin ol.</string>
+    <string name="retry_search">Tekrar Ara</string>
+    <string name="connecting_to">Bağlanıyor: %1$s</string>
+</resources>

@@ -1,0 +1,20 @@
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+
+# Gradle / Android
+.gradle/
+build/
+*.iml
+local.properties
+.idea/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
