@@ -76,5 +76,3 @@ Bu dosyayı TV'ye (USB bellek, ADB, ya da "Send files to TV" tarzı bir araçla)
   "Tekrar Ara" butonuyla manuel tetiklemen gerekiyor.
 - Birden fazla PC bulunursa şu an **otomatik ilkini seçiyor** — bir seçim ekranı
   eklenebilir.
-
-Bu maddelerden hangisiyle devam etmek istersin?
